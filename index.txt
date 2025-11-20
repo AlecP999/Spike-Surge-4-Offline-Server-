@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spike Surge</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #111;
+            color: red;
+            font-family: Courier New, Courier, monospacef;
+            display: flex;
+            flex-direction: column;
+            height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 20px;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        iframe {
+            width: 75vw;   /* 75% of screen width */
+            height: 75vh;  /* 75% of screen height */
+            border: none;
+            border-radius: 10px;
+            background: black;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Spike Surge</h1>
+    </header>
+
+    <main>
+        <iframe 
+            src="https://scratch.mit.edu/projects/1245336746/embed" 
+            allowtransparency="true"
+            allowfullscreen>
+        </iframe>
+    </main>
+
+</body>
+</html>
